@@ -1,156 +1,68 @@
-# Ciao! Sono Alessandro Memmola 👋
+# Ciao, sono Alessandro Memmola
 
-Sviluppatore indipendente e fondatore di **Memmola Labs**.
+**Sviluppatore indipendente · Progettazione e sviluppo software · Fondatore di Memmola Labs**
 
-Progetto e sviluppo applicazioni, utility desktop e strumenti web con un obiettivo semplice: creare software utile, accessibile e capace di risolvere problemi concreti.
+Progetto applicazioni, strumenti web e utility desktop partendo da esigenze concrete, con particolare attenzione alla qualità dell'esperienza utente, alla privacy e all'efficienza delle soluzioni.
 
-Lavoro principalmente con **Flutter, Python, JavaScript e tecnologie AI locali**, seguendo personalmente l'intero ciclo di sviluppo: dall'idea e dalla progettazione dell'interfaccia fino allo sviluppo, ai test e alla pubblicazione.
+Mi occupo dell'intero ciclo di sviluppo, dall'analisi iniziale e dalla progettazione dell'interfaccia fino all'implementazione, ai test, alla documentazione e alla distribuzione.
 
-## 🚀 Progetti principali
+[**Sito personale →**](https://alessandromemmola.com) · [**Memmola Labs →**](https://memmolalabs.com) · [**Contatti →**](mailto:info@alessandromemmola.com)
 
-### 💻 SlangBit
+## Ambiti di lavoro
 
-Utility di traduzione desktop per Windows progettata per integrare la traduzione direttamente nel normale flusso di lavoro.
+- **Web e presenza digitale:** analisi tecnica dei siti, progettazione e sviluppo di interfacce web responsive, accessibilità e ottimizzazione.
+- **Sviluppo software:** applicazioni mobile e desktop, tool operativi, prototipi e strumenti su misura.
+- **Intelligenza artificiale applicata:** integrazione di modelli AI, elaborazione locale dei dati e sperimentazione di soluzioni specializzate.
+- **Automazione e integrazioni:** API, flussi di lavoro, backend leggeri e strumenti per semplificare attività ripetitive.
 
-Seleziona e copia un testo, premi **ALT+Z** e continua a lavorare.
+## Progetti selezionati
 
-SlangBit utilizza modelli AI locali, funziona completamente offline e non invia i testi a servizi di traduzione esterni.
+Memmola Labs è il brand attraverso cui sviluppo e presento i miei progetti indipendenti. Questi prodotti rappresentano anche una parte del mio portfolio tecnico.
 
-→ [Scopri SlangBit](https://slangbit.com)
+| Progetto | Descrizione |
+| --- | --- |
+| [**SlangBit**](https://slangbit.com) | Traduzione desktop per Windows integrata nel flusso di lavoro, con scorciatoia ALT+Z e modelli AI locali. Dopo l'installazione dei modelli, funziona offline. |
+| [**ImmoBit**](https://memmolalabs.com/immobit) | Applicazione per la valutazione guidata degli immobili, con checklist, punteggi, fotografie, note e confronti. |
+| [**AutoBit**](https://memmolalabs.com/autobit) | Strumento per il controllo e la valutazione di auto e moto attraverso percorsi guidati, punteggi e confronti. |
+| [**Memmola Labs Viewer**](https://memmolalabs.com/viewer/) | Applicazione web installabile per visualizzare e confrontare le valutazioni di ImmoBit e AutoBit, con elaborazione dei file sul dispositivo. |
+| [**Reindexme**](https://reindexme.com) | Strumento web e widget per facilitare l'aggiornamento delle anteprime dei link condivisi su LinkedIn. |
+| **CivicAI** | Estensione del browser per aiutare a formulare segnalazioni civiche chiare e strutturate, lasciando all'utente il controllo del testo e dell'invio. |
+| [**DotTap Game**](https://memmolalabs.com/dottap) | Gioco arcade basato su velocità, precisione e riflessi, con quattro modalità di gioco. |
+| [**ScentWeave**](https://memmolalabs.com/scentweave) | Applicazione per organizzare ricordi, profumi, fotografie ed esperienze in una mappa visuale di connessioni personali. |
+| [**AskingStars**](https://askingstars.com) | Progetto web di intrattenimento con oroscopo interattivo e widget incorporabile. |
 
-→ [Disponibile su Microsoft Store](https://apps.microsoft.com/detail/9mvktr6xwl27?hl=it-IT&gl=IT)
+Scopri gli altri progetti e le relative informazioni su [memmolalabs.com](https://memmolalabs.com).
 
----
+## Tecnologie
 
-### 🏠 ImmoBit
+| Ambito | Tecnologie e strumenti |
+| --- | --- |
+| Web | HTML, CSS, JavaScript, Progressive Web App (PWA) |
+| Mobile e desktop | Flutter, Dart, Android, Windows |
+| Backend e integrazioni | Python, API REST, SQL, Supabase |
+| AI locale | CTranslate2, OPUS-MT, modelli di elaborazione del linguaggio |
+| Versionamento e distribuzione | Git, GitHub, Netlify, Google Play Console, Microsoft Partner Center |
 
-App Android per la valutazione guidata degli immobili.
+## Come lavoro
 
-Permette di analizzare un immobile attraverso checklist, punteggi, fotografie, note, archivio personale, confronti ed esportazione delle valutazioni.
+- Analisi delle esigenze e definizione della soluzione.
+- Progettazione dell'esperienza utente e sviluppo.
+- Test, debugging, ottimizzazione e documentazione.
+- Distribuzione e manutenzione del software.
 
-→ [Scopri ImmoBit](https://memmolalabs.com/immobit)
+Preferisco, quando appropriato, architetture semplici, dipendenze contenute e soluzioni offline-first che riducano la necessità di trasmettere dati a servizi esterni.
 
-→ [Disponibile su Google Play](https://play.google.com/store/apps/details?id=com.memmolalabs.immobit)
+## Contatti
 
----
+Sono aperto a confronti tecnici, collaborazioni e nuovi progetti.
 
-### 🚗 AutoBit
-
-App Android per il controllo e la valutazione di auto, moto e veicoli.
-
-Aiuta ad analizzare lo stato di un veicolo attraverso checklist guidate, punteggi, fotografie, note e strumenti di confronto.
-
-→ [Scopri AutoBit](https://memmolalabs.com/autobit)
-
-→ [Disponibile su Google Play](https://play.google.com/store/apps/details?id=com.memmolalabs.autobit)
-
----
-
-### 🎯 DotTap Game
-
-Gioco arcade basato su velocità, precisione e riflessi.
-
-Quattro modalità di gioco mettono alla prova concentrazione, rapidità e capacità di reazione, dalle partite veloci alle sfide più intense.
-
-→ [Scopri DotTap](https://memmolalabs.com/dottap)
-
-→ [Disponibile su Google Play](https://play.google.com/store/apps/details?id=com.memmolalabs.dottapgame)
-
----
-
-### 🌿 ScentWeave
-
-Una tela personale dei ricordi progettata per collegare profumi, esperienze, fotografie e momenti significativi.
-
-Ogni ricordo diventa un nodo all'interno di una mappa visiva personale, permettendo di creare connessioni tra esperienze e costruire nel tempo un archivio dei propri ricordi.
-
-→ [Scopri ScentWeave](https://memmolalabs.com/scentweave)
-
-→ [Disponibile su Google Play](https://play.google.com/store/apps/details?id=com.memmolalabs.scentweave)
-
-
-### 🖥️ Memmola Labs Viewer
-
-Viewer gratuito per aprire e presentare le valutazioni create con ImmoBit e AutoBit.
-
-Funziona direttamente nel browser, può essere installato come applicazione desktop e mantiene i dati sul dispositivo dell'utente.
-
-→ [Apri Memmola Labs Viewer](https://memmolalabs.com/viewer/)
+- **Sito personale:** [alessandromemmola.com](https://alessandromemmola.com)
+- **Portfolio Memmola Labs:** [memmolalabs.com](https://memmolalabs.com)
+- **Email:** [info@alessandromemmola.com](mailto:info@alessandromemmola.com)
+- **LinkedIn:** [Alessandro Memmola](https://www.linkedin.com/in/alessandro-memmola-233868372/)
+- **X:** [@MemmolaLabs](https://x.com/MemmolaLabs)
+- **Product Hunt:** [@alessandromemmola](https://www.producthunt.com/@alessandromemmola)
 
 ---
 
-### 🔄 Reindexme
-
-Tool web per facilitare l'aggiornamento delle anteprime e la re-indicizzazione dei profili LinkedIn modificati.
-
-→ [Visita Reindexme](https://reindexme.com)
-
-→ [Prova il widget embeddabile](https://reindexme.com/widget-demo.html)
-
----
-
-### ⭐ AskingStars
-
-Oroscopo interattivo e ironico: fai una domanda alle stelle o alla cartomante e ricevi risposte divertenti e personalizzate.
-
-→ [Visita AskingStars](https://askingstars.com)
-
-→ [Prova il widget embeddabile](https://askingstars.com/widget-demo.html)
-
----
-
-## 🛠️ Tecnologie
-
-**Mobile & Desktop**
-
-Flutter · Dart · Windows Desktop · Android
-
-**Backend & AI locale**
-
-Python · CTranslate2 · OPUS-MT · Marian Tokenizers
-
-**Web**
-
-HTML · CSS · JavaScript · PWA · GitHub Pages · Vercel
-
-**Tool & piattaforme**
-
-GitHub · Google Play Console · Microsoft Partner Center · Google APIs
-
----
-
-## 🔬 Come lavoro
-
-Sviluppo progetti indipendenti partendo da problemi e necessità concrete.
-
-Mi occupo direttamente di:
-
-* progettazione del prodotto;
-* sviluppo;
-* UI e UX;
-* testing;
-* debugging;
-* distribuzione;
-* documentazione;
-* pubblicazione sugli Store.
-
-Una particolare attenzione è dedicata alla creazione di software **offline-first**, alla privacy e alla riduzione della dipendenza da servizi esterni.
-
----
-
-## 🌐 Contatti & Social
-
-* 🌐 [Sito personale](https://alessandromemmola.com)
-* 📧 [Email](mailto:info@alessandromemmola.com)
-* 🐦 [X / Memmola Labs](https://x.com/MemmolaLabs)
-* 💼 [LinkedIn](https://www.linkedin.com/in/alessandro-memmola-233868372/)
-* 🐙 [GitHub](https://github.com/alessandromemmola)
-* 🚀 [Product Hunt](https://www.producthunt.com/@alessandromemmola)
-
----
-
-💡 Sempre aperto a collaborazioni, nuovi progetti, idee fuori dagli schemi e feedback.
-
-© 2026 Alessandro Memmola
-
-[![GitHub followers](https://img.shields.io/github/followers/alessandromemmola?style=social)](https://github.com/alessandromemmola)
+**English summary:** Independent software developer and founder of Memmola Labs. I design and develop web, mobile and desktop applications, digital tools and local AI solutions, with a focus on practical problems, user experience and privacy. Explore my [personal website](https://alessandromemmola.com) and [project portfolio](https://memmolalabs.com).
