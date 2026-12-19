@@ -26,7 +26,7 @@ Memmola Labs è il brand attraverso cui sviluppo e presento i miei progetti indi
 | [**AutoBit**](https://memmolalabs.com/autobit) | Strumento per il controllo e la valutazione di auto e moto attraverso percorsi guidati, punteggi e confronti. |
 | [**Memmola Labs Viewer**](https://memmolalabs.com/viewer/) | Applicazione web installabile per visualizzare e confrontare le valutazioni di ImmoBit e AutoBit, con elaborazione dei file sul dispositivo. |
 | [**Reindexme**](https://reindexme.com) | Strumento web e widget per facilitare l'aggiornamento delle anteprime dei link condivisi su LinkedIn. |
-| **CivicAI** | Estensione del browser per aiutare a formulare segnalazioni civiche chiare e strutturate, lasciando all'utente il controllo del testo e dell'invio. |
+| [**CivicAI**](https://memmolalabs.com/civicai) | Estensione del browser per aiutare a formulare segnalazioni civiche chiare e strutturate, lasciando all'utente il controllo del testo e dell'invio. |
 | [**DotTap Game**](https://memmolalabs.com/dottap) | Gioco arcade basato su velocità, precisione e riflessi, con quattro modalità di gioco. |
 | [**ScentWeave**](https://memmolalabs.com/scentweave) | Applicazione per organizzare ricordi, profumi, fotografie ed esperienze in una mappa visuale di connessioni personali. |
 | [**AskingStars**](https://askingstars.com) | Progetto web di intrattenimento con oroscopo interattivo e widget incorporabile. |
